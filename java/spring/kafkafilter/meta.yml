@@ -1,0 +1,6 @@
+completed: 2026-12-02
+labId: O64AYB
+docker:
+  image:
+    - confluentinc/cp-zookeeper
+    - confluentinc/cp-kafka
