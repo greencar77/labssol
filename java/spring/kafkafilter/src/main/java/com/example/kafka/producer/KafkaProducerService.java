@@ -10,6 +10,7 @@ import org.springframework.stereotype.Service;
 
 import java.time.Instant;
 import java.util.UUID;
+import java.util.concurrent.ThreadLocalRandom;
 
 import static com.example.kafka.KafkaTopicConfig.DEMO_TOPIC;
 
@@ -30,7 +31,7 @@ public class KafkaProducerService {
         DemoMessage message = new DemoMessage(
                 UUID.randomUUID(),
                 Instant.now(),
-                "Kafka demo message"
+                ThreadLocalRandom.current().nextBoolean() ? "accepted" : "ignored"
         );
         logger.info("Producing message: {}", message);
         this.kafkaTemplate.send(DEMO_TOPIC, message);
