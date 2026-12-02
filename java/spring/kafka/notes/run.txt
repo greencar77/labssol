@@ -1,8 +1,0 @@
-docker --version
-
-1) run Docker Desktop
-2) docker compose up -d
-3) docker compose down
-4) docker compose up -d
-(3 items)
-5) KafkaDemoApplication
