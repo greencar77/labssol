@@ -1,0 +1,11 @@
+completed: 2026-12-03
+labId: FG9Z9Q
+tags:
+  - springboot
+  - import_org.springframework.kafka.listener.adapter.RecordFilterStrategy
+  - mvndep_org.springframework.boot:spring-boot-starter-json
+  - mvndep_org.org.springframework.kafka:spring-kafka
+docker:
+  image:
+    - confluentinc/cp-zookeeper
+    - confluentinc/cp-kafka
