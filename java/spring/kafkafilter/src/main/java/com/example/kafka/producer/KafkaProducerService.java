@@ -8,7 +8,6 @@ import org.springframework.scheduling.annotation.EnableScheduling;
 import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Service;
 
-import java.time.Instant;
 import java.util.UUID;
 import java.util.concurrent.ThreadLocalRandom;
 
@@ -30,7 +29,6 @@ public class KafkaProducerService {
     public void sendMessage() {
         DemoMessage message = new DemoMessage(
                 UUID.randomUUID(),
-                Instant.now(),
                 ThreadLocalRandom.current().nextBoolean() ? "accepted" : "ignored"
         );
         logger.info("Producing message: {}", message);
